@@ -2,6 +2,8 @@ public class Main {
     public static void main(String[] args) {
     StudentController controller = new StudentController();
     controller.run();
+
+    System.out.println("student details displayed successfully.feature branch");
     }
 }
 //DRY : One place to find student by ID
